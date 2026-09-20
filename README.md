@@ -1,217 +1,171 @@
-mkdir -p .github/workflows scripts
 
-# ---------------- README.md ----------------
-cat > README.md <<'EOF'
+<!-- Typing SVG Header -->
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranav-sre/pranav-sre/main/dark.svg">
-  <img alt="Pranav Tiwari" src="https://raw.githubusercontent.com/pranav-sre/pranav-sre/main/light.svg">
-</picture>
-
-### ☁️ Cloud & DevOps Engineer · SRE Enthusiast · Agentic AI Explorer
-
-*B.Tech CSE '28 @ GLA University, Mathura · Building production-grade AWS infrastructure*
-
-<img alt="Streak" src="https://streak-stats.demolab.com/?user=pranav-sre&hide_border=true&background=FFFFFF&stroke=0891B2&ring=7C3AED&fire=059669&currStreakLabel=0891B2&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=94A3B8&titleColor=0891B2&card_width=1180" />
-<br/>
-<img alt="Stats" src="https://github-readme-stats.vercel.app/api?username=pranav-sre&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=0891B2&icon_color=7C3AED&text_color=0F172A&bg_color=FFFFFF&card_width=500" />
-<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranav-sre&layout=compact&langs_count=8&hide_border=true&title_color=0891B2&text_color=0F172A&bg_color=FFFFFF&card_width=500" />
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Hey+%F0%9F%91%8B+I'm+Pranav+Tiwari;Aspiring+SRE+%2B+GenAI+Engineer;Building+AI+Systems+That+Run+at+3+AM+%F0%9F%8C%99;AWS+%7C+Kubernetes+%7C+Python+%7C+LangChain" alt="Typing SVG" />
 </div>
-
-## 👋 About me
-
-I build cloud-native infrastructure and data pipelines on **AWS**, and I care about the boring-but-critical parts: automation, observability, security and cost. I'm working toward **Site Reliability Engineering** and experimenting with **Agentic AI** systems.
-
-- 🔭 Building: production-grade AWS data platforms with Infrastructure as Code
-- 🌱 Learning: Kubernetes (CKA), Terraform, Prometheus & Grafana
-- 🎯 Preparing: AWS Solutions Architect Associate · Certified Kubernetes Administrator (CKA)
-- 🏅 Certified: Microsoft Azure Fundamentals (AZ-900) · AWS Academy Cloud Foundations
-- 📫 Reach me: pranavtiwari0813@gmail.com
-
-## 🛠️ Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,py,bash,java,linux,git,githubactions,docker,kubernetes,terraform,prometheus,grafana&perline=7&theme=light" />
+  ```
+╔══════════════════════════════════════════════════════════════╗
+║                   >> PRANAV TIWARI //                        ║
+╠══════════════════════════════════════════════════════════════╣
+║  Role        │ Aspiring SRE + GenAI Engineer                 ║
+║  Education   │ B.Tech CSE @ GLA University (3rd Year)        ║
+║  Status      │ Building • Learning • Shipping                ║
+║  Location    │ Mathura, Uttar Pradesh, India                  ║
+╠══════════════════════════════════════════════════════════════╣
+║  Core Lang   │ Python                                        ║
+║  Core Cloud  │ AWS (S3, Glue, Athena, CloudWatch, IAM)       ║
+║  Core Infra  │ Kubernetes • Terraform • Docker               ║
+║  Core AI     │ LangChain • LLM APIs • Agentic Systems        ║
+╠══════════════════════════════════════════════════════════════╣
+║  GitHub      │ github.com/pranav-sre                         ║
+║  LinkedIn    │ linkedin.com/in/pranav-tiwari-6209a1374       ║
+║  Email       │ pranavtiwari0813@gmail.com                    ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
 </div>
 
-| Area | Tools |
+---
+
+## 🔭 About Me
+
+- 🔭 I'm currently working on — **ZIPIT Data Lake (AWS)** + Kubernetes + Terraform Infrastructure
+- 🤝 I'm looking to collaborate on — **Cloud/DevOps open source projects (CNCF ecosystem)**
+- 🆘 I'm looking for help with — **Getting my first Cloud/DevOps internship**
+- 🌱 I'm currently learning — **Python • Kubernetes • Terraform • AWS SAA • LangChain**
+- 💬 Ask me about — **AWS Data Lake, Medallion Architecture, Python ETL, Cloud Cost Optimization**
+- ⚡ Fun fact — **Built Netflix-scale Medallion Architecture as a 2nd year student 🚀**
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Cloud & Infrastructure**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+**Languages & Tools**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AWS CLI](https://img.shields.io/badge/AWS_CLI-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+
+**AWS Services**
+
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
+![Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Athena](https://img.shields.io/badge/Amazon_Athena-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
+**AI & GenAI Track**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Project
+
+<div align="center">
+
+| | ZIPIT — AWS Food Delivery Data Lake |
 |---|---|
-| **AWS** | S3 · Glue · Athena · CloudWatch · IAM · CloudFormation · SNS · EC2 · Lambda |
-| **Languages** | Python (boto3, pandas, pyarrow) · SQL · Java · Bash |
-| **DevOps** | Docker · GitHub Actions · Linux · Git · Kubernetes *(learning)* · Terraform *(learning)* |
-| **Monitoring** | CloudWatch · Prometheus *(learning)* · Grafana *(learning)* |
-| **AI / GenAI** | LangChain · LLM APIs · Agentic AI systems |
-| **Concepts** | SRE · Medallion Architecture · ETL · IaC · CI/CD · Cloud Security |
+| 🏗️ **Architecture** | Medallion Architecture (Bronze → Silver → Gold) |
+| ☁️ **Cloud** | AWS S3, Glue, Athena, CloudWatch, CloudFormation |
+| 🐍 **Language** | Python (boto3, pandas, pyarrow) |
+| 📊 **Scale** | 10,000+ records, 5 domain tables, 8 SQL queries |
+| 💰 **Cost saved** | 87% storage reduction, 80% lifecycle cost cut |
+| 🔒 **Security** | AES-256, IAM least-privilege, MFA on root |
+| ⚡ **IaC** | Full CloudFormation — single CLI command deploy |
 
-## 🚀 Featured project: ZIPIT Data Lake
-
-A production-style **AWS food-delivery data lake** with a Bronze → Silver → Gold medallion architecture.
-
-- ⚙️ Python ETL (boto3, pandas, pyarrow): **87% storage reduction** via CSV → Parquet, schemas auto-registered in Glue
-- 🔎 Serverless analytics on Athena: 8 BI queries on 10,000+ records at under ₹0.01 per query
-- 📈 CloudWatch dashboard plus 4 SNS-triggered alarms for pipeline health
-- 🔐 IAM least-privilege, AES-256 encryption, S3 versioning, Glacier lifecycle (**~80% long-term cost reduction**)
-- 🧱 Entire stack deployed with **one CloudFormation CLI command**
-
-👉 **[github.com/pranav-sre/zipit-data-lake](https://github.com/pranav-sre/zipit-data-lake)**
-
-<div align="center">
-
-<a href="https://github.com/pranav-sre?tab=repositories">
-  <img alt="Projects" src="https://raw.githubusercontent.com/pranav-sre/pranav-sre/projects/projects.svg" />
-</a>
+[![ZIPIT Repo](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranav-sre/zipit-data-lake)
 
 </div>
 
-## 🎓 Certifications
+---
 
-- Microsoft Certified: **Azure Fundamentals (AZ-900)**
-- **AWS Academy Graduate**: Cloud Foundations
-- Microsoft **AI Skills Fest 2026**
-- **Deloitte** Technology Job Simulation (Forage): built a GitHub Actions CI/CD pipeline
-- **Datacom** Intro to Cloud Job Simulation (Forage): deployed a cloud app via GitHub Actions
-- **NPTEL (IIT)**: Software Engineering
+## 📜 Certifications
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/snake-light.svg">
-</picture>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/pranav-tiwari-6209a1374"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A101F"></a>
-<a href="https://x.com/PranavTiwari013"><img alt="X" src="https://img.shields.io/badge/X-0A101F?style=for-the-badge&logo=x&logoColor=white&labelColor=0A101F"></a>
-<a href="mailto:pranavtiwari0813@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F"></a>
+| Certification | Issuer | Year |
+|---|---|---|
+| 🏅 Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | 2026 
+| 🏅 AI Skills Fest 2026 | Microsoft | 2026 |
+| 🏅 AWS Academy Graduate — Cloud Foundations | Amazon Web Services | 2026 |
+| 🏅 Software Engineering | NPTEL — IIT | 2025 |
+| 🏅 Introduction to Environmental Engineering | Coursera | 2026 |
 
 </div>
-EOF
 
-# ---------------- Banners ----------------
-cat > light.svg <<'EOF'
-<svg width="1180" height="240" viewBox="0 0 1180 240" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0891B2"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
-  </defs>
-  <rect width="1180" height="240" fill="#FFFFFF"/>
-  <rect x="0" y="0" width="1180" height="6" fill="url(#g)"/>
-  <text x="590" y="110" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="url(#g)">Pranav Tiwari</text>
-  <text x="590" y="158" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#475569">Cloud &amp; DevOps Engineer · SRE · Agentic AI</text>
-  <text x="590" y="200" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">AWS · Terraform · Kubernetes · Python · CI/CD</text>
-</svg>
-EOF
-sed -e 's/#FFFFFF/#0B1220/' -e 's/#475569/#CBD5E1/' -e 's/#94A3B8/#64748B/' light.svg > dark.svg
+---
 
-# ---------------- Projects data ----------------
-cat > projects.json <<'EOF'
-[
-  {
-    "name": "ZIPIT Data Lake",
-    "desc": "Production AWS food-delivery data lake with a Bronze/Silver/Gold medallion architecture, 87% storage reduction via Parquet, and one-command CloudFormation deploys.",
-    "tech": ["S3", "Glue", "Athena", "CloudWatch", "CloudFormation", "Python"],
-    "url": "github.com/pranav-sre/zipit-data-lake"
-  }
-]
-EOF
+## 📊 GitHub Stats
 
-# ---------------- SVG generator ----------------
-cat > scripts/generate_projects.py <<'EOF'
-import json, os, textwrap
-from xml.sax.saxutils import escape
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pranav-sre&show_icons=true&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00FF41&icon_color=00FF41&text_color=ffffff" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranav-sre&layout=compact&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=ffffff" height="165"/>
+</div>
 
-projects = json.load(open("projects.json", encoding="utf-8"))
-W, PAD, COLS, GAP, CH = 1180, 20, 3, 20, 210
-cw = (W - 2 * PAD - (COLS - 1) * GAP) // COLS
-rows = max(1, (len(projects) + COLS - 1) // COLS)
-H = 70 + rows * CH + (rows - 1) * GAP + PAD
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pranav-sre&theme=matrix&hide_border=true&background=0d1117&stroke=00FF41&ring=00FF41&fire=FF6B6B&currStreakLabel=00FF41" />
+</div>
 
-style = (
-    ".card{fill:#F8FAFC;stroke:#E2E8F0}.t{fill:#0F172A}.m{fill:#475569}.a{fill:#0891B2}"
-    "@media (prefers-color-scheme:dark){.card{fill:#0F172A;stroke:#1E293B}"
-    ".t{fill:#F1F5F9}.m{fill:#94A3B8}.a{fill:#22D3EE}}"
-    "text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}"
-)
+---
 
-out = [f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">',
-       f"<style>{style}</style>",
-       '<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0891B2"/>'
-       '<stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>',
-       f'<text x="{PAD}" y="42" font-size="24" font-weight="700" class="a">Featured Projects</text>']
+## 🗺️ Roadmap
 
-for i, p in enumerate(projects):
-    x = PAD + (i % COLS) * (cw + GAP)
-    y = 64 + (i // COLS) * (CH + GAP)
-    out.append(f'<rect x="{x}" y="{y}" width="{cw}" height="{CH}" rx="14" class="card"/>')
-    out.append(f'<rect x="{x}" y="{y}" width="{cw}" height="5" rx="2" fill="url(#g)"/>')
-    out.append(f'<text x="{x+20}" y="{y+40}" font-size="19" font-weight="700" class="t">{escape(p["name"])}</text>')
-    for n, line in enumerate(textwrap.wrap(p.get("desc", ""), 46)[:4]):
-        out.append(f'<text x="{x+20}" y="{y+68+n*20}" font-size="13.5" class="m">{escape(line)}</text>')
-    tech = " · ".join(p.get("tech", []))
-    for n, line in enumerate(textwrap.wrap(tech, 50)[:2]):
-        out.append(f'<text x="{x+20}" y="{y+CH-56+n*18}" font-size="13" font-weight="600" class="a">{escape(line)}</text>')
-    out.append(f'<text x="{x+20}" y="{y+CH-16}" font-size="12" class="m">{escape(p.get("url",""))}</text>')
+<div align="center">
 
-out.append("</svg>")
-os.makedirs("dist", exist_ok=True)
-open("dist/projects.svg", "w", encoding="utf-8").write("\n".join(out))
-print("Wrote dist/projects.svg")
-EOF
+| Timeline | Goal | Status |
+|---|---|---|
+| 2026 Now | AWS CCP → AWS SAA → CKA | 🔄 In Progress |
+| Jul-Dec 2026 | K8s + Terraform + Prometheus/Grafana Project | 📅 Upcoming |
+| Jan-Mar 2027 | AI Incident Assistant (LangChain + K8s) | 📅 Upcoming |
+| Apr-Jun 2027 | Placement: SRE + GenAI Engineer | 🎯 Target |
+| 2028+ | Senior AI Platform Engineer \| ₹40-50 LPA | 🚀 Vision |
 
-# ---------------- Workflows ----------------
-cat > .github/workflows/snake.yml <<'EOF'
-name: Generate Snake
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-permissions:
-  contents: write
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-light.svg?palette=github-light
-            dist/snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-EOF
+</div>
 
-cat > .github/workflows/projects.yml <<'EOF'
-name: Projects Card
-on:
-  push:
-    branches: [main]
-    paths: [projects.json, scripts/generate_projects.py]
-  workflow_dispatch:
-permissions:
-  contents: write
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: python scripts/generate_projects.py
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: projects
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-EOF
+---
 
-echo "✅ All files created. Now: git add . && git commit -m 'profile' && git push"
+## 🐍 Contribution Graph
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/github-snake-dark.svg" alt="Snake animation" />
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranav-tiwari-6209a1374)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranav-sre)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavtiwari0813@gmail.com)
+
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=pranav-sre&color=00FF41&style=for-the-badge&label=PROFILE+VIEWS" />
+</div>
+
+---
+
+<div align="center">
+<i>I don't just want to use the cloud. I want to be the person who keeps it running at 3 AM. 🌙</i>
+</div>
