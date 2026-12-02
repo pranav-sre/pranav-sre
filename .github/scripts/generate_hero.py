@@ -165,15 +165,15 @@ def build(theme_name):
 
     ys = [162, 185, 208, 231, 254, 277, 308, 331, 354, 377, 400]
     for i, ((label, value), y) in enumerate(zip(LABELS, ys)):
-        a(f'<text x="470" y="{y}" font-size="14" fill="{t["text"]}" opacity="0">'
-          f'<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="{0.2+i*0.12:.2f}s" fill="freeze"/>'
+        a(f'<text x="470" y="{y}" font-size="14" fill="{t["text"]}" opacity="1">'
+          f'<animate attributeName="opacity" values="0.55;1" dur="0.55s" begin="{0.2+i*0.12:.2f}s" fill="freeze"/>'
           f'{e(dotted(label, value))}</text>')
 
     a(f'<text x="470" y="431" font-size="14" fill="{t["muted"]}">'
       '- Contact ' + '-' * 68 + '</text>')
     for i, ((label, value), y) in enumerate(zip(CONTACTS, (454, 477, 500, 523))):
-        a(f'<text x="470" y="{y}" font-size="14" fill="{t["text"]}" opacity="0">'
-          f'<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="{1.5+i*0.14:.2f}s" fill="freeze"/>'
+        a(f'<text x="470" y="{y}" font-size="14" fill="{t["text"]}" opacity="1">'
+          f'<animate attributeName="opacity" values="0.55;1" dur="0.55s" begin="{1.5+i*0.14:.2f}s" fill="freeze"/>'
           f'{e(dotted(label, value))}</text>')
 
     a(f'<text x="470" y="577" font-size="14" fill="{t["muted"]}">'

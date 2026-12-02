@@ -44,7 +44,7 @@ def build(theme):
     for i, (name, issuer, year) in enumerate(CERTS):
         y = 54 + i * 58
         delay = 0.2 + i * 0.15
-        a.append(f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="{delay:.2f}s" fill="freeze"/>')
+        a.append(f'<g opacity="1"><animate attributeName="opacity" values="0.55;1" dur="0.6s" begin="{delay:.2f}s" fill="freeze"/>')
         a.append(f'<rect x="20" y="{y}" width="1140" height="46" rx="8" fill="{t["pill"]}" '
                  f'stroke="{t["stroke"]}"><animate attributeName="stroke-opacity" values="0.4;1;0.4" '
                  f'dur="5s" begin="{i*0.7:.1f}s" repeatCount="indefinite"/></rect>')
