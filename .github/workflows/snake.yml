@@ -15,13 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-light.svg?color_snake=%230891B2&color_dots=#ebedf0,#a5b4fc,#818cf8,#6366f1,#0891B2
-            dist/snake-dark.svg?color_snake=%23C084FC&color_dots=#2d3343,#4b5563,#7C3AED,#A78BFA,#22D3EE
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate snake SVGs from contribution data
+        run: python3 .github/scripts/generate_snake_preview.py
+
+      - name: Collect SVGs
+        run: |
+          mkdir -p dist
+          cp output/snake-dark.svg dist/snake-dark.svg
+          cp output/snake-light.svg dist/snake-light.svg
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
