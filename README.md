@@ -1,43 +1,58 @@
+<!-- ===== THEME-AWARE TYPING HERO ===== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3200&pause=1000&color=22D3EE&background=0A101F&center=true&vCenter=true&width=900&lines=Hey%20I%27m%20Pranav%20Tiwari;Cloud%20%26%20DevOps%20Engineer-in-training;Building%20AWS%20systems%20at%203%20AM;AWS%20%7C%20Azure%20%7C%20Docker%20%7C%20Python" />
+  <img width="100%" alt="Pranav Tiwari — Cloud and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3200&pause=1000&color=0891B2&background=F8FAFC&center=true&vCenter=true&width=900&lines=Hey%20I%27m%20Pranav%20Tiwari;Cloud%20%26%20DevOps%20Engineer-in-training;Building%20AWS%20systems%20at%203%20AM;AWS%20%7C%20Azure%20%7C%20Docker%20%7C%20Python" />
+</picture>
 
-<!-- Typing SVG Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Hey+%F0%9F%91%8B+I'm+Pranav+Tiwari;Aspiring+SRE+%2B+GenAI+Engineer;Building+AI+Systems+That+Run+at+3+AM+%F0%9F%8C%99;AWS+%7C+Kubernetes+%7C+Python+%7C+LangChain" alt="Typing SVG" />
-</div>
 
-<div align="center">
-
-  ```
-╔══════════════════════════════════════════════════════════════╗
-║                   >> PRANAV TIWARI //                        ║
-╠══════════════════════════════════════════════════════════════╣
-║  Role        │ Aspiring SRE + GenAI Engineer                 ║
-║  Education   │ B.Tech CSE @ GLA University (3rd Year)        ║
-║  Status      │ Building • Learning • Shipping                ║
-║  Location    │ Mathura, Uttar Pradesh, India                  ║
-╠══════════════════════════════════════════════════════════════╣
-║  Core Lang   │ Python                                        ║
-║  Core Cloud  │ AWS (S3, Glue, Athena, CloudWatch, IAM)       ║
-║  Core Infra  │ Kubernetes • Terraform • Docker               ║
-║  Core AI     │ LangChain • LLM APIs • Agentic Systems        ║
-╠══════════════════════════════════════════════════════════════╣
-║  GitHub      │ github.com/pranav-sre                         ║
-║  LinkedIn    │ linkedin.com/in/pranav-tiwari-6209a1374       ║
-║  Email       │ pranavtiwari0813@gmail.com                    ║
-╚══════════════════════════════════════════════════════════════╝
-```
+![B.Tech CSE](https://img.shields.io/badge/B.Tech-CSE%20%7C%202024--2028-7C3AED?style=for-the-badge)
+![Location](https://img.shields.io/badge/Mathura-India-10B981?style=for-the-badge)
+![Status](https://img.shields.io/badge/Open%20to-Cloud%20%26%20DevOps%20Internships-0891B2?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🔭 About Me
+## 👋 About Me
 
-- 🔭 I'm currently working on — **ZIPIT Data Lake (AWS)** + Kubernetes + Terraform Infrastructure
-- 🤝 I'm looking to collaborate on — **Cloud/DevOps open source projects (CNCF ecosystem)**
-- 🆘 I'm looking for help with — **Getting my first Cloud/DevOps internship**
-- 🌱 I'm currently learning — **Python • Kubernetes • Terraform • AWS SAA • LangChain**
-- 💬 Ask me about — **AWS Data Lake, Medallion Architecture, Python ETL, Cloud Cost Optimization**
-- ⚡ Fun fact — **Built Netflix-scale Medallion Architecture as a 2nd year student 🚀**
+<div align="center">
+
+> I don't just want to use the cloud. I want to be the person who keeps it running at 3 AM. 🌙
+
+</div>
+
+- ☁️ **Currently building:** AWS data lakes, Python ETL pipelines and CI/CD workflows.
+- 🔭 **Looking for:** Cloud, DevOps and SRE internships where I can own real infrastructure.
+- 🌱 **Currently learning:** Kubernetes, Terraform, monitoring and production-grade observability.
+- 🧠 **Ask me about:** Amazon S3, AWS Glue, Athena, CloudFormation, IAM, medallion architecture and GitHub Actions.
+- ⚡ **Fun fact:** I built a three-zone medallion data lake as a B.Tech student and documented every service in code.
+
+---
+
+## 📊 GitHub Stats & Streak
+
+<div align="center">
+
+<!-- Streak — full width -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=pranav-sre&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=pranav-sre&hide_border=true&background=FFFFFF&stroke=0891B2&ring=7C3AED&fire=059669&currStreakLabel=0891B2&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=94A3B8&titleColor=0891B2&card_width=1180" alt="Pranav's GitHub streak" />
+</picture>
+
+<br/>
+
+<!-- Stats + Top languages -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=pranav-sre&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" />
+  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=pranav-sre&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=0891B2&icon_color=7C3AED&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Pranav's GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=pranav-sre&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" />
+  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=pranav-sre&layout=compact&langs_count=8&hide_border=true&title_color=0891B2&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Top languages" />
+</picture>
+
+</div>
 
 ---
 
@@ -48,50 +63,93 @@
 **Cloud & Infrastructure**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![OpenStack](https://img.shields.io/badge/OpenStack-EA043C?style=for-the-badge&logo=openstack&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-**Languages & Tools**
+**Programming & Data**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**DevOps & Workflow**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![AWS CLI](https://img.shields.io/badge/AWS_CLI-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![PyArrow](https://img.shields.io/badge/PyArrow-0B3B5A?style=for-the-badge&logo=apache&logoColor=white)
 
-**AWS Services**
+**AWS Services Used**
 
-![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
-![Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Athena](https://img.shields.io/badge/Amazon_Athena-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
+![AWS Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Amazon Athena](https://img.shields.io/badge/Amazon_Athena-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![CloudFormation](https://img.shields.io/badge/CloudFormation-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-**AI & GenAI Track**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Amazon SNS](https://img.shields.io/badge/Amazon_SNS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![IAM](https://img.shields.io/badge/IAM-DD344C?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <div align="center">
 
 | | ZIPIT — AWS Food Delivery Data Lake |
 |---|---|
-| 🏗️ **Architecture** | Medallion Architecture (Bronze → Silver → Gold) |
-| ☁️ **Cloud** | AWS S3, Glue, Athena, CloudWatch, CloudFormation |
-| 🐍 **Language** | Python (boto3, pandas, pyarrow) |
-| 📊 **Scale** | 10,000+ records, 5 domain tables, 8 SQL queries |
-| 💰 **Cost saved** | 87% storage reduction, 80% lifecycle cost cut |
-| 🔒 **Security** | AES-256, IAM least-privilege, MFA on root |
-| ⚡ **IaC** | Full CloudFormation — single CLI command deploy |
+| 🏗️ **Architecture** | Medallion Architecture: Bronze → Silver → Gold |
+| ☁️ **Cloud** | AWS S3, Glue, Athena, IAM, CloudFormation, CloudWatch, SNS |
+| 🐍 **Language** | Python: boto3, pandas, pyarrow |
+| 📊 **Scale** | 5,000+ orders across 5 domain tables |
+| 🔎 **Analytics** | 8 Athena SQL queries for business KPIs |
+| 💾 **Optimization** | CSV → Parquet conversion, 87% storage reduction |
+| 🔒 **Security** | Least-privilege IAM, SSE-S3 AES-256, versioning, lifecycle policies |
+| ⚙️ **Automation** | GitHub Actions CI with compile checks, cfn-lint and pytest |
 
-[![ZIPIT Repo](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranav-sre/zipit-data-lake)
+[![View ZIPIT](https://img.shields.io/badge/View_ZIPIT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranav-sre/zipit-data-lake)
+
+</div>
+
+<div align="center">
+
+| | Eventra — Event Management & Ticket Booking |
+|---|---|
+| 👥 **Role** | Team Lead, B.Tech Mini Project, Group 10 |
+| 🧩 **Stack** | HTML, CSS, vanilla JavaScript, json-server REST API |
+| 🎟️ **Features** | Event browsing, search, filters, booking, admin event CRUD, revenue dashboard |
+| 🚀 **Deployment** | Frontend deployed on Netlify |
+| 🔗 **Role note** | Owned the home page, admin dashboard and shared JavaScript API layer |
+
+[![View Eventra](https://img.shields.io/badge/View_Eventra-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranav-sre/Mini-Project-Fullstack)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://nighteventra.netlify.app/)
+
+</div>
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+| Metric | Result |
+|---|---:|
+| Orders processed in ZIPIT | 5,000+ |
+| Storage reduction with Parquet | 87% |
+| Athena business queries shipped | 8 |
+| Infrastructure deployment | 1-command CloudFormation |
+| Projects shipped with public repos | 2 |
 
 </div>
 
@@ -101,51 +159,14 @@
 
 <div align="center">
 
-| Certification | Issuer | Year |
-|---|---|---|
-| 🏅 Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | 2026 
-| 🏅 AI Skills Fest 2026 | Microsoft | 2026 |
-| 🏅 AWS Academy Graduate — Cloud Foundations | Amazon Web Services | 2026 |
-| 🏅 Software Engineering | NPTEL — IIT | 2025 |
-| 🏅 Introduction to Environmental Engineering | Coursera | 2026 |
+| Certification | Issuer | Year | Link |
+|---|---|---:|---|
+| AWS Certified AI Practitioner | Amazon Web Services | 2026 | [AWS Certification](https://aws.amazon.com/certification/) |
+| AWS Academy Graduate — Cloud Foundations | AWS Academy | 2026 | [AWS Training](https://aws.amazon.com/training/) |
+| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | 2026 | [Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) |
 
-</div>
+> Issuer links point to official certification pages. Add credential-verification URLs here later if you have them.
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pranav-sre&show_icons=true&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00FF41&icon_color=00FF41&text_color=ffffff" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranav-sre&layout=compact&theme=matrix&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=ffffff" height="165"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pranav-sre&theme=matrix&hide_border=true&background=0d1117&stroke=00FF41&ring=00FF41&fire=FF6B6B&currStreakLabel=00FF41" />
-</div>
-
----
-
-## 🗺️ Roadmap
-
-<div align="center">
-
-| Timeline | Goal | Status |
-|---|---|---|
-| 2026 Now | AWS CCP → AWS SAA → CKA | 🔄 In Progress |
-| Jul-Dec 2026 | K8s + Terraform + Prometheus/Grafana Project | 📅 Upcoming |
-| Jan-Mar 2027 | AI Incident Assistant (LangChain + K8s) | 📅 Upcoming |
-| Apr-Jun 2027 | Placement: SRE + GenAI Engineer | 🎯 Target |
-| 2028+ | Senior AI Platform Engineer \| ₹40-50 LPA | 🚀 Vision |
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/github-snake-dark.svg" alt="Snake animation" />
 </div>
 
 ---
@@ -154,18 +175,22 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranav-tiwari-6209a1374)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranav-sre)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavtiwari0813@gmail.com)
+<a href="https://www.linkedin.com/in/pranav-tiwari-6209a1374"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/pranav-sre"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+&nbsp;&nbsp;
+<a href="mailto:pranavtiwari0813@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+&nbsp;&nbsp;
+<a href="tel:+918881550858"><img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" /></a>
 
-</div>
+<img src="https://komarev.com/ghpvc/?username=pranav-sre&color=22D3EE&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=pranav-sre&color=00FF41&style=for-the-badge&label=PROFILE+VIEWS" />
 </div>
 
 ---
 
 <div align="center">
-<i>I don't just want to use the cloud. I want to be the person who keeps it running at 3 AM. 🌙</i>
+
+<i>Cloud. DevOps. Relentless learning. 🚀</i>
+
 </div>
