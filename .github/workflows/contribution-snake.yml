@@ -27,8 +27,8 @@ jobs:
       - name: Collect SVGs
         run: |
           mkdir -p dist
-          cp output/snake-dark.svg dist/snake-dark.svg
-          cp output/snake-light.svg dist/snake-light.svg
+          cp output/snake-dark.svg dist/snake-dark-v2.svg
+          cp output/snake-light.svg dist/snake-light-v2.svg
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
