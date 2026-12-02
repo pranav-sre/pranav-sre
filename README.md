@@ -35,9 +35,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/snake-light.svg" />
-  <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/snake-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/snake-light.svg?v=2" />
+  <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/pranav-sre/pranav-sre/output/snake-light.svg?v=2" />
 </picture>
 
 </div>
