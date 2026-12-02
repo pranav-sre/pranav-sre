@@ -69,12 +69,6 @@
   <img width="100%" alt="Certifications" src="https://raw.githubusercontent.com/pranav-sre/pranav-sre/main/certifications-light.svg" />
 </picture>
 
-| Certification | Issuer | Year |
-|---|---|---:|
-| AWS Certified AI Practitioner | Amazon Web Services | 2026 |
-| AWS Academy Graduate — Cloud Foundations | AWS Academy | 2026 |
-| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | 2026 |
-
 </div>
 
 <!-- ===== SOCIAL BADGES ===== -->
