@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ZIPIT",
+    "repo": "pranav-sre/zipit-data-lake",
+    "logo": "zipit.png",
+    "description": "AWS medallion data lake with Python ETL, Athena analytics and IaC.",
+    "tags": ["AWS", "Python", "IaC"]
+  },
+  {
+    "name": "Eventra",
+    "repo": "pranav-sre/Mini-Project-Fullstack",
+    "logo": "eventra.png",
+    "description": "Team-led event booking platform with admin dashboard and live demo.",
+    "tags": ["JavaScript", "REST", "Netlify"]
+  }
+]
